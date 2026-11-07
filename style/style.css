@@ -88,29 +88,7 @@ main .hero .hero__net {
 
 /*Warning*/
 main .attention {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    background-color: var(--color3);
-    width: 50%;
-    margin: 0 auto;
-    padding: 20px;
-    margin-bottom: 5vh;
-    border: solid 3px var(--color2);
-    border-radius: 20px;
-}
-
-main .attention i {
-    color: var(--color1);
-    font-size: 1.4rem;
-    margin: 0px 20px;
-}
-
-main .attention:hover {
-    transition: all ease-in-out 250ms;
-    border: solid 3px var(--color1);
-    box-shadow: 0px 0px 10px var(--color1);
+    display: none;
 }
 
 /* Présentation */
@@ -551,3 +529,35 @@ main .projet .prj6 {
     background-size: 35%;
     background-position: 5% center;
 }
+
+
+/* Visible uniquement sur petit écran (< 768px) */
+@media (max-width: 768px) {
+  main .attention {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--color3);
+    width: 70%;
+    margin: 0 auto;
+    padding: 20px;
+    margin-bottom: 5vh;
+    border: solid 3px var(--color2);
+    border-radius: 20px;
+}
+
+main .attention i {
+    color: var(--color1);
+    font-size: 2rem;
+    margin: 0px 20px;
+}
+
+main .attention:hover {
+    transition: all ease-in-out 250ms;
+    border: solid 3px var(--color1);
+    box-shadow: 0px 0px 10px var(--color1);
+}
+  }
+
+
