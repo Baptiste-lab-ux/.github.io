@@ -108,6 +108,22 @@ main .presentation .span__title {
     margin-top: 1%;
 }
 
+main .card .social__card {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    font-size: 2rem;
+}
+
+main .card .social__card a {
+    color: var(--color2);
+}
+
+main .card .social__card a:hover {
+    color: var(--color1);
+}
+
 main .presentation h3 {
     text-align: center;
     font-family: monospace;
@@ -167,7 +183,7 @@ main .presentation .card h3 {
     color: var(--color1);
 }
 
-main .presentation .card div {
+main .presentation .card .hobby__card {
     display: flex;
     flex-direction: column;
 }
